@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Thirty years after Linus's Law, AI gives more projects more eyes on their code.">
+  <title>Linus's Law of Robotics</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f7f5ef;
+      color: #242a28;
+      font: 1.125rem/1.75 Georgia, "Times New Roman", serif;
+    }
+    main { max-width: 48rem; margin: auto; padding: 4rem 1.5rem 5rem; }
+    .eyebrow {
+      color: #426c5b;
+      font: 700 0.8rem/1.4 system-ui, sans-serif;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    h1 { font-size: clamp(2.8rem, 8vw, 5rem); line-height: 1.04; letter-spacing: -0.04em; margin: 1rem 0 1.5rem; }
+    .lead { color: #4b5851; font-size: 1.4rem; line-height: 1.5; }
+    hr { border: 0; border-top: 1px solid #cbd4ca; margin: 3rem 0; }
+    h2 { font-size: 1.8rem; line-height: 1.2; margin-top: 2.5rem; }
+    blockquote {
+      border-left: 4px solid #719784;
+      color: #315846;
+      font-size: 1.35rem;
+      margin: 2rem 0;
+      padding-left: 1.5rem;
+    }
+    a { color: #245c43; }
+    footer { color: #526057; font: 0.875rem/1.5 system-ui, sans-serif; margin-top: 4rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <header>
+        <p class="eyebrow">Open source · Artificial intelligence</p>
+        <h1>Linus's Law of Robotics</h1>
+        <p class="lead">Thirty years after an observation about open source, AI is giving more projects the one thing they were missing: enough eyeballs.</p>
+      </header>
+
+      <hr>
+
+      <p>In 1997, Eric S. Raymond gave a name to an idea inspired by the development of Linux. In <a href="http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/">The Cathedral and the Bazaar</a>, he called it Linus's Law:</p>
+
+      <blockquote>Given enough eyeballs, all bugs are shallow.</blockquote>
+
+      <p>The point was not that bugs are easy. It was that a problem that stops one person can be obvious to someone with a different perspective. When code is open and enough people look, report, and experiment, more of those perspectives have a chance to meet the problem.</p>
+
+      <h2>The missing eyeballs</h2>
+      <p>For a popular project, that promise can be real. For a small library maintained by one exhausted volunteer, publishing the source does not summon a crowd. There are far more projects than there are people with the time and context to review them. Open code makes inspection possible; it does not ensure that inspection happens.</p>
+
+      <p>Nearly thirty years later, AI changes the economics of looking. A maintainer can ask a model to explain unfamiliar code, examine a patch, suggest edge cases, or draft a test. Different tools and prompts can offer different perspectives in minutes. A project that could never attract a room full of reviewers can now invite a few robotic eyeballs to the table.</p>
+
+      <h2>More eyes, not an oracle</h2>
+      <p>That does not make the original law literally true, or make a model a substitute for a community. AI can miss subtle defects, invent problems, misunderstand requirements, and agree with its own mistakes. Several answers can share the same blind spot. A convincing review is not the same thing as a correct one.</p>
+
+      <p>The useful loop still belongs to people: give the tool relevant context, ask it to look for specific failure modes, check its claims against the code, and turn useful findings into tests. Run those tests and review the fix. Protect private code and data according to the rules of the tools you use. Human judgment, diverse reviewers, and careful verification remain essential.</p>
+
+      <h2>A new kind of crowd</h2>
+      <p>Linus's Law described what could happen when enough minds could look. AI does not reproduce those minds, but it can make another pass over the code available to far more maintainers, far more often. That makes the old insight newly practical, especially where a human crowd never arrived.</p>
+
+      <p>Call it Linus's Law of Robotics: <em>given enough robotic eyeballs, more bugs have a chance to become shallow.</em> The promise is not that every bug disappears. It is that fewer projects have to look alone.</p>
+    </article>
+    <footer>Linus's Law of Robotics</footer>
+  </main>
+</body>
+</html>
